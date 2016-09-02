@@ -40,3 +40,22 @@ for i in `seq 1 1000`
 done
    
 rm "$cookiejar"
+
+
+
+
+
+
+
+
+
+
+
+# Exploit Title: WatchGuard Firewalls - ifconfig Privilege Escalation (ESCALATEPLOWMAN)
+# Date: 19-08-2016
+# Exploit Author: Shadow Brokers
+# Vendor Homepage: http://www.watchguard.com/
+
+ 
+Full Exploit:
+https://github.com/offensive-security/exploit-database-bin-sploits/raw/master/sploits/40270.zip
